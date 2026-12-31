@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+
+  <title>ROW590 - The Ghost Protocol</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- 3D GAME WORLD -->
+  <div id="game-container"></div>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen">
+    <h1>ROW590</h1>
+    <p>THE GHOST PROTOCOL</p>
+    <span>INITIALIZING SYSTEM...</span>
+  </div>
+
+  <!-- MAIN MENU -->
+  <main id="main-menu">
+
+    <header>
+      <div class="logo">ROW590</div>
+      <div class="subtitle">THE GHOST PROTOCOL</div>
+    </header>
+
+    <section class="menu-content">
+
+      <p class="eyebrow">EVERY IDENTITY IS A LIE</p>
+
+      <h1>
+        LIVE YOUR<br>
+        <span>OWN STORY.</span>
+      </h1>
+
+      <p class="description">
+        A world of secrets. A life of betrayal.
+        A mission without limits.
+      </p>
+
+      <button id="play-button">
+        ENTER THE WORLD
+      </button>
+
+      <p class="version">
+        OPEN WORLD AGENT EXPERIENCE · V1.0
+      </p>
+
+    </section>
+
+    <footer>
+      <span>VARENCIA</span>
+      <span>CLASSIFIED ACCESS</span>
+    </footer>
+
+  </main>
+
+  <!-- GAME ENGINE -->
+  <script type="module" src="game.js"></script>
+
+</body>
+</html>
+
